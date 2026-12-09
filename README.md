@@ -8,7 +8,7 @@
 
 ## EM / Antenna
 
-* [High Performance Microstrip Patch Antenna for 5.8 GHz](https://github.com/szoftveres/RF_microwave/tree/main/em_antenna/patch/)
+* [Aperture-coupled patch array for 5.8 GHz](https://github.com/szoftveres/RF_microwave/tree/main/em_antenna/patch/)
 * [915MHz Dipole with Gamma-match](https://github.com/szoftveres/RF_microwave/tree/main/em_antenna/dipole_915_gamma)
 * [Microstrip to waveguide adapter](https://github.com/szoftveres/RF_microwave/tree/main/em_antenna/wg_adapter)
 * [Pillbox Vacuum Window, 81-86 GHz, WR12 waveguide](https://github.com/szoftveres/RF_microwave/tree/main/OpenEMS/waveguide)
