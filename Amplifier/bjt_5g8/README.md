@@ -20,3 +20,7 @@ S-parameter (DIY [VNA](https://github.com/szoftveres/RF_instruments/tree/main/vn
 
 ![spar_meas](spar_meas.png)
 
+As an on-board LNA of a [5.8 GHz patch antenna](https://github.com/szoftveres/RF_microwave/tree/main/em_antenna/patch/):
+
+![antenna](antenna.jpg)
+

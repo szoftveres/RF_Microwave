@@ -1,6 +1,6 @@
 ## Experimental FMCW Radar
 
-The purpose of this experimental radar was to test out an easy-to-build, fully DIY (RF amplifiers, VCO, beamforming antennas, splitters, etc..) RF system as well as simple digital signal processing algorithms in GNU Octave.
+Fully DIY (RF amplifiers, VCO, beamforming antennas, splitters, etc..) RF system, and GNU Octave digital signal processing algorithm.
 
 ### Architecture
 
@@ -30,7 +30,7 @@ The on-board trimmer (RV1) sets the center frequency of the oscillator anywhere 
 
 ![VCO_photo](vco_photo.jpg)
 
-#### Driver amplifier
+#### Driver RF amplifier
 
 The driver amplifier amplifies the signal from the VCO, to where it's sufficient to drive the mixer through the Wilkinson splitter - the Mini-Circuits ADE-5+ mixer used in this project requires +7 dBm LO power, hence the driver amplifier has to be able to provide +10 dBm at its output. The other branch of the Wilkinson splitter either goes directly to the Tx antenna, or can drive a PA for more Tx output power.
 

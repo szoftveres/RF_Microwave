@@ -111,3 +111,8 @@ It should be noted that neither the RF source, nor the power measurement tool (e
 ![gain_pair](gain_pair.jpg)
 
 Measured gain of the 2x2 array at 5.8 GHz, using two built examples and the above method, is **+10.6 dBi**.
+
+With a 3D-printed radome and an [on-board LNA](https://github.com/szoftveres/RF_microwave/tree/main/Amplifier/bjt_5g8):
+
+![radome](radome.jpg)
+
