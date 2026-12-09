@@ -64,9 +64,9 @@ The transmitter is my [DIY 6 GHz signal generator](https://github.com/szoftveres
 
 A simple 2x2 beamforming array can be constructed out of four identical antenna elements, placed at identical distances (ideally λ/2) from each other, and fed in phase. An array like this (of omnidirectional radiators) produces a 60° beam, and consequently has more directivity than just a single element. The directivity (and gain) can be further increased slightly by increasing the distance between the elements, to about 3/4λ, at the expense of new sidelobes. Once the distance between the elements reaches 1 λ, the sidelobes grow to just as big in size as the main lobe.
 
-An adverse effect of close proximity of individual elements is inter-coupling, which (among other things) results in a feedpoint impedance change (each element is picking up a 180° out of phase signal from the adjacent element).
+An adverse effect of close proximity of individual elements is element inter-coupling, which (among other things) results in a feedpoint impedance change (each element is picking up a 180° out of phase signal from the adjacent element).
 
-In this design, the elements are placed approximately 3/4λ (34mm) from each other, which is slightly more than 1/2λ, mainly to minimize the cross-coupling between elements. Since the individual elements are already sufficiently directional, slidelobes due to this arrangement (as opposed to an array made of omnidirectional elements) are sufficiently suppressed.
+In this design, the elements are placed approximately 3/4λ (34mm) from each other, which is slightly more than 1/2λ, mainly to minimize the inter-coupling between elements. Since the individual elements are already sufficiently directional, slidelobes due to this arrangement (as opposed to an array made of omnidirectional elements) are sufficiently suppressed.
 
 ![array_csxcad](array_csxcad.png)
 
@@ -106,7 +106,7 @@ However, a calibrated reference antenna isn't always available. In that case, ac
 
 ![gain_formula](gain_formula.png)
 
-To make things even simpler, neither the RF source, nor the power measurement tool (e.g. spectrum analyzer) need to be *absolute level* calibrated, i.e. the only requirement is that hte the power *difference (in dB)* between the available RF power and the received RF power needs to be known. This further relaxes the instrumentation requirements.
+To make things even simpler, neither the RF source, nor the power measurement tool (e.g. spectrum analyzer) need to be *absolute level* calibrated, i.e. only the power *difference (in dB)* between the available RF power and the received RF power needs to be known. This further relaxes the instrumentation requirements.
 
 ![gain_pair](gain_pair.jpg)
 
