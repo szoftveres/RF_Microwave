@@ -22,7 +22,7 @@ The microstrip feed line crosses the coupling aperture in the middle, and ends i
 
 The result (as expected from a regular, simple patch antenna) is very narrow-band performance, barely sufficient to cover the ~ 200 MHz bandwidth of the 5.8 GHz ISM band.
 
-An example was built and measured (with my DIY [VNA](https://github.com/szoftveres/RF_instruments/tree/main/vna)):
+An example was built and measured (with my DIY [VNA](https://szoftveres.github.io/vna/)):
 
 ![design](simplepatch_s11_meas.png)  ![single](singleantenna.jpg)
 
@@ -44,7 +44,7 @@ Built antenna, made of two pieces (the active and the passive parts), and bolted
 
 ![stack_side](stack_side.jpg)
 
-[VNA](https://github.com/szoftveres/RF_instruments/tree/main/vna) measurement of the antenna confirms the expected broader bandwidth:
+[VNA](https://szoftveres.github.io/vna/) measurement of the antenna confirms the expected broader bandwidth:
 
 ![design](stackedpatch_s11_meas.png)
 
@@ -92,7 +92,7 @@ Built example, with combiners and corporate-feed network on the back side:
 
 ![array_front](array_front.jpg)  ![array_back](array_back.jpg)
 
-[VNA](https://github.com/szoftveres/RF_instruments/tree/main/vna) measurement:
+[VNA](https://szoftveres.github.io/vna/) measurement:
 
 ![array_s11](array_s11.png)
 

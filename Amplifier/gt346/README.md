@@ -8,7 +8,7 @@ LNA of this style would be used as the first stage in 1960's European solid-stat
 
 Germanium has an inherent speed advantage over silicon due to its higher charge carrier mobility, which made germanium the preferred choice for building RF transistors until more advanced silicon processes and devices (e.g. dual-gate MOSFET) eventually arrived.
 
-S-parameters, measured (with my [DIY VNA](https://github.com/szoftveres/RF_instruments/tree/main/vna)) at -30 dBm power level:
+S-parameters, measured (with my [DIY VNA](https://szoftveres.github.io/vna/)) at -30 dBm power level:
 
 ![vna](vna.png)
 
